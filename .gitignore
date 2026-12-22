@@ -1,0 +1,30 @@
+# added by GitHub Manager
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak
+*.swp
+~$*
+.idea/
+.vs/
+__pycache__/
+*.pyc
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.jks
+*.keystore
+/Code v3.2.1/dist/
+/Code v3.2.1/build/
+/Code v3.2.1/coverage/
+/Code v3.2.1/.next/
+/Code v3.2.1/.nuxt/
+/Code v3.2.1/.cache/
+/Code v3.2.1/.turbo/
+/Code v3.2.1/out/
+/Code v3.2.1/vendor/
+/Code v3.2.1/.phpunit.result.cache
